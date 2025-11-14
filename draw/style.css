@@ -1,0 +1,23 @@
+body {
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.line {
+    width: 50px;
+    height: 300px;
+    background-color: cyan;
+    transform: rotatey(45deg);
+    margin: 2px;
+    animation: julian 0.5s infinite alternate;
+}
+
+@keyframes julian {
+    0%{
+        transform: rotate(0deg);
+    }
+    
+}
